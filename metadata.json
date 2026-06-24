@@ -1,0 +1,6 @@
+{
+  "name": "Smart Recipe Search & Ingredient Filter",
+  "description": "A full-stack recipe search engine with ingredient filtering, user authentication, recipe details, personal favorites, and search history, powered by TheMealDB API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
